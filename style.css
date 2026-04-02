@@ -1,0 +1,166 @@
+body {
+    background-color: whitesmoke;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.container {
+    width: 1200px;
+}
+
+ul {
+    display: inline-block;
+    margin-left: 200px;
+}
+
+li {
+    display: inline-block;
+    width: 100px;
+    vertical-align: middle;
+}
+
+img {
+    vertical-align: middle;
+}
+
+.intro {
+    margin-top: 100px;
+}
+
+.intro__right {
+    display: inline-block;
+    width: 50%;
+    vertical-align: middle;
+}
+
+.intro__img {
+    width: 400px;
+    vertical-align: middle;
+}
+
+.intro__title {
+    text-align: start;
+    width: 400px;
+}
+
+.intro__text {
+    text-align: start;
+    width: 400px;
+}
+
+.intro__btn {
+    padding: 10px;
+    background-color: #34547A;
+    border: none;
+    color: white;
+}
+
+.about__title {
+    margin-top: 100px;
+}
+
+.about__text {
+    width: 540px;
+    color: gray;
+    font-weight: 100;
+}
+
+.note {
+    background-color: #34547A;
+    height: 120px;
+}
+
+.projects {
+    height: 100px;
+    display: inline-block;
+    padding: 20px;
+}
+
+.projects__text {
+    display: inline-block;
+    color: white;
+    vertical-align: middle;
+    margin-left: 20px;
+    text-align: start;
+}
+
+
+.skills {
+    margin: 60px auto;
+
+}
+
+.skills__left {
+    display: inline-block;
+    vertical-align: middle;
+    text-align: start;
+}
+
+.skills__text {
+    color: gray;
+}
+
+.skills__img {
+    vertical-align: middle;
+    width: 500px;
+    margin-left: 70px;
+}
+
+.work {
+    padding: 70px 20px;
+    background-color: rgb(231, 231, 231);
+}
+
+.work__text {
+    width: 490px;
+    color: gray;
+}
+
+.work__img {
+    width: 1000px;
+}
+
+
+.gallery {
+    width: 1250px;
+    margin: 60px auto;
+}
+
+.gallery__img {
+    width: 305px;
+}
+
+.microsoft__img {
+    width: 200px;
+    margin: 40px 30px;
+}
+
+
+.footer {
+    padding: 40px 20px;
+    background-color: #34547A;
+}
+
+.footer__left {
+    width: 50%;
+    display: inline-block;
+    text-align: start;
+    color: white;
+    vertical-align: middle;
+}
+
+.footer__right {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.footer__wk {
+    margin-left: 20px;
+}
